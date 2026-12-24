@@ -1,5 +1,7 @@
 # AI Developer Toolkit MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mjaskolski-developer-toolkit-mcp-bec8420f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mjaskolski-developer-toolkit-mcp-bec8420f)
+
 The documentation, as a tool your agent can call.
 
 Your agent already guesses at Cursor flags, Claude Code hooks and Codex config. Point it here instead and it reads the guide — mid-prompt, without you leaving the editor. A public, **read-only** MCP endpoint over 140+ free, open guides per language on agentic software engineering, in EN and PL, from [developertoolkit.ai](https://developertoolkit.ai/en/). No account, no API key.
